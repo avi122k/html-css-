@@ -1,0 +1,102 @@
+body{
+margin: 1cm;
+padding:0 ;
+
+
+}
+
+
+.backimg {
+   position: fixed;
+   top: 0;
+   left: 0;
+   width: 100%;
+   height: 100%;
+   background-image: url('ss-hpsa-dashboard.jpeg'); 
+   background-size: cover;
+   background-position: center;
+   background-repeat: no-repeat;
+   filter: blur(8px); 
+   z-index: -1;
+}
+
+/* Main content */
+.content {
+   position: relative;
+   z-index: 1;
+   margin: 1cm;
+}
+
+h1{
+   margin-left: 0;
+margin: 0;
+   border: 1 solid white;
+   background-color: rgb(189, 192, 196);
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+   
+ 
+}
+
+.box{
+   width: 33cm;
+   height: 17cm;
+   border: 2px solid rgb(253, 249, 249);
+   border-radius: 9px ;
+   border-style:inset;
+   margin: 0;
+   padding: 0;
+   background-color: white;
+  
+}
+h2{
+margin-top: 1px;
+   padding: 0;
+   font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.box1{
+  width: 31cm;
+   margin-top: 0.7cm;
+   margin-left: 0.4cm;
+   padding: 10px;
+   height: 12cm;
+  border: 1px solid rgb(173, 164, 164);
+  background-origin: padding-box;
+  border-right: 0.5px solid rgb(228, 220, 220);
+  border-bottom: 0.5px solid rgb(228, 220, 220) ;
+  
+}
+.subtext{
+   margin: 1cm;
+   font-size: 19px;
+   
+}
+.refresh{
+   font-size: 0.4cm;
+   margin-left: 18cm;
+   font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+   color: blue;
+}
+.primary{
+   margin: top 0;;
+   margin-left: 1.7cm;
+   font-size: 19px;
+   
+}
+.logo {
+   display: flex;
+   align-items: center;
+   gap: 20px; /* space between logo and button */
+   margin-top: 20px;
+   margin-left: 1.6cm; /* you can adjust this as needed */
+}
+
+.logo button {
+   background-color: #0071c5;
+   color: white;
+   border: none;
+   padding: 4px 3px;
+   border-radius: 5px;
+   cursor: pointer;
+   font-size: 11px;
+}
+
